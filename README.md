@@ -163,21 +163,18 @@ Tests mock GitHub responses because live network calls are slow, flaky, rate-lim
 
 ## Screenshots
 
-Add screenshots here after running the app locally:
+### Empty dashboard
 
-```md
-![Dashboard empty state](docs/screenshots/dashboard-empty.png)
-![Generated review](docs/screenshots/generated-review.png)
-![Changed files and patch preview](docs/screenshots/changed-files.png)
-```
+![Empty dashboard](public/screenshots/empty-dashboard.png)
 
-Suggested screenshots:
+### Invalid URL validation
 
-- Empty dashboard before submitting a PR URL.
-- Successful generated review with summary and findings visible.
-- Changed files section showing metadata and a patch preview.
-- Error state for an invalid PR URL.
+![Invalid URL validation](public/screenshots/invalid-url.png)
 
-## CI
+### Successful PR analysis
 
-The GitHub Actions workflow in `.github/workflows/ci.yml` installs dependencies, generates the Prisma client, runs typecheck, and runs tests.
+![Successful PR analysis](public/screenshots/successful-review.png)
+
+### Generated review sections
+
+![Generated review sections](public/screenshots/review-sections.png)
