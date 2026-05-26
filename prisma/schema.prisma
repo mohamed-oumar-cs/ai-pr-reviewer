@@ -1,0 +1,32 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Review {
+  id             String   @id @default(cuid())
+  prUrl          String
+  owner          String
+  repo           String
+  pullNumber     Int
+  title          String
+  author         String?
+  baseBranch     String?
+  headBranch     String?
+  state          String?
+  summary        String
+  riskyFiles     Json
+  possibleBugs   Json
+  suggestions    Json
+  suggestedTests Json
+  rawMetadata    Json?
+  rawFiles       Json?
+  createdAt      DateTime @default(now())
+
+  @@index([owner, repo, pullNumber])
+  @@index([createdAt])
+}
